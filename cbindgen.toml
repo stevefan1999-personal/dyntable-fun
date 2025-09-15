@@ -1,0 +1,22 @@
+language = "C++"
+
+tab_width = 4
+documentation_style = "doxy"
+style = "both"
+cpp_compat = true
+
+[parse]
+parse_deps = true
+include = ["dyntable", "dyntable-fun", "safer_ffi"]
+
+[macro_expansion]
+bitflags = true
+
+[fn]
+sort_by = "None"
+
+[parse.expand]
+crates = ["dyntable", "dyntable-fun", "safer_ffi"]
+
+[export]
+include = ["register", "Foo", "SupertraitVTable", "SubtraitVTable", "DoubleSubtraitVTable", "InfoPrinter"]
